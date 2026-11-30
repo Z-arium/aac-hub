@@ -1,0 +1,16 @@
+{
+ "slug": "module-conflictdata",
+ "title": "Module:ConflictData",
+ "ns": 828,
+ "model": "Scribunto",
+ "pageid": 61411,
+ "revid": 64924,
+ "updated": "2026-11-30T19:26:00Z",
+ "source": "https://wiki.aa-classic.com/Module:ConflictData",
+ "headings": [],
+ "tables": [],
+ "images": [],
+ "text": "-- Module:ConflictData -- Written by the Ayanad sync bot from the Discord conflict pings, do not edit by hand unless you are testing. -- zone = the moment (epoch seconds, UTC) the conflict started. The in-game event starts 30 minutes later. -- Zone keys: aegis (Aegis Island, Defend the Seal), whale (Whalesong Harbor, Whalesong Siege) return { conflicts = { aegis = 1796078820, }, by = \"discord ping\", updated = \"2026-11-30 22:48:01 UTC\", }",
+ "html": "<pre><code>-- Module:ConflictData\n-- Written by the Ayanad sync bot from the Discord conflict pings, do not edit by hand unless you are testing.\n-- zone = the moment (epoch seconds, UTC) the conflict started. The in-game event starts 30 minutes later.\n-- Zone keys: aegis (Aegis Island, Defend the Seal), whale (Whalesong Harbor, Whalesong Siege)\nreturn {\n\tconflicts = {\n\t\taegis = 1796078820,\n\t},\n\tby = \"discord ping\",\n\tupdated = \"2026-11-30 22:48:01 UTC\",\n}</code></pre>",
+ "wikitext": "-- Module:ConflictData\n-- Written by the Ayanad sync bot from the Discord conflict pings, do not edit by hand unless you are testing.\n-- zone = the moment (epoch seconds, UTC) the conflict started. The in-game event starts 30 minutes later.\n-- Zone keys: aegis (Aegis Island, Defend the Seal), whale (Whalesong Harbor, Whalesong Siege)\nreturn {\n\tconflicts = {\n\t\taegis = 1796078820,\n\t},\n\tby = \"discord ping\",\n\tupdated = \"2026-11-30 22:48:01 UTC\",\n}"
+}

@@ -1,0 +1,86 @@
+{
+ "slug": "news-patch-notes-november-24-2026",
+ "title": "News/📜Patch Notes - November 24, 2026",
+ "ns": 0,
+ "model": "wikitext",
+ "pageid": 61408,
+ "revid": 64871,
+ "updated": "2026-11-24T16:05:25Z",
+ "source": "https://wiki.aa-classic.com/News/%F0%9F%93%9CPatch_Notes_-_November_24,_2026",
+ "headings": [
+  {
+   "level": 2,
+   "id": "Features",
+   "text": "Features"
+  },
+  {
+   "level": 2,
+   "id": "Bug_Fixes",
+   "text": "Bug Fixes"
+  },
+  {
+   "level": 2,
+   "id": "Addon_API",
+   "text": "Addon API"
+  }
+ ],
+ "tables": [
+  {
+   "heading": "Features",
+   "caption": "",
+   "headers": [
+    "Mana Seal",
+    "Delphinad (old → new)",
+    "Ayanad (old → new)"
+   ],
+   "rows": [
+    [
+     "One-Hander Metal",
+     "12 → 22",
+     "29 (unchanged)"
+    ],
+    [
+     "Two-Hander Metal",
+     "12 → 22",
+     "29 (unchanged)"
+    ],
+    [
+     "Wooden",
+     "12 → 22",
+     "29 (unchanged)"
+    ],
+    [
+     "Musical",
+     "12 → 22",
+     "29 (unchanged)"
+    ],
+    [
+     "Chest (Cloth / Leather / Plate)",
+     "51 → 75",
+     "77 → 98"
+    ],
+    [
+     "Pants (Cloth / Leather / Plate)",
+     "38 → 65",
+     "58 → 85"
+    ],
+    [
+     "Medium (Cloth / Leather / Plate)",
+     "32 → 55",
+     "48 → 72"
+    ],
+    [
+     "Small (Cloth / Leather / Plate)",
+     "19 → 45",
+     "29 → 59"
+    ]
+   ]
+  }
+ ],
+ "images": [
+  "News aac discovery thumbnail big-f03e7c.png"
+ ],
+ "text": "Update24 November 2026·All news·Original post on aa-classic.com 📜Patch Notes - November 24, 2026 Choose your Ayanad accessory with new Enlightened Jewelry Mana Sigils! Shadow sets gain Shadow Veil, Red Freighters become Growlgate Smugglers, and the Ghost Wedding Festival haunts White Arden until Dec 7. Plus Mana Seal changes and fixes! Features New: Enlightened Jewelry Mana Sigils. Crafted at the Starlight Salvage Forge under Mana Seals, requiring 230,000 Machining. The cost is 203 mana wisps, small or large. Remember, this allows you to choose your resulting accessory. Use the Small mana sigil on an Enlightened ring or earring (Ayanad, Arcanist, Shadow, Oracle, Berserker, Oath or Salvation). It becomes a Cloaked Enlightened Ayanad Ring or Earring of the same grade. Use the Large mana sigil on an Enlightened necklace (Ayanad, Arcanist, Shadow, Oracle, Berserker, or the Colossus, Dread and Tempest boss necklaces). It becomes a Cloaked Enlightened Ayanad Necklace of the same grade. Open the cloaked item to choose any Enlightened Ayanad version of that slot. Mana Seals for weapons and armor now cost more wisps. This has been adjusted from recipes created long ago on ArcheAge Classic, when the economy was much different. What was intended to be a luxury method of allowing regrading at a lower tier like Magnificent has turned into the preferred crafting method for generating wisps. This is a necessary change for the crafting economy of ArcheAge Classic. Mana Seal Delphinad (old → new) Ayanad (old → new) One-Hander Metal 12 → 22 29 (unchanged) Two-Hander Metal 12 → 22 29 (unchanged) Wooden 12 → 22 29 (unchanged) Musical 12 → 22 29 (unchanged) Chest (Cloth / Leather / Plate) 51 → 75 77 → 98 Pants (Cloth / Leather / Plate) 38 → 65 58 → 85 Medium (Cloth / Leather / Plate) 32 → 55 48 → 72 Small (Cloth / Leather / Plate) 19 → 45 29 → 59 Enlightened Shadow 3-piece set effect has been expanded upon. Shadow Veil: when Stealth ends or is broken, enemies can't target you for 1.5 seconds. There is a cooldown that stops this triggering again for 10 seconds. Killing a player resets the cooldown of Stealth. Red Farm Freighters can now become a Growlgate Smuggler. New Carpentry Workbench recipe: Scroll: Red Farm Freighter + Growlgate Smuggler Fusion Certificate gives a Scroll: Growlgate Smuggler. The Red Hauler Fusion Certificate used to make the freighter red is given back. The Ghost Wedding Festival has returned to White Arden. Step through the Rift: Ghost Wedding to take on the festival quests and earn Ghost Wedding Festival Commemorative Coins. The festival runs until December 7. Bug Fixes The issue with Mist Missile Rain triggering properly has had fixes applied. It should be much more consistent now. Radiant Defense Mark now causes Refreshment to apply the same rank that Bear's Vigor would cause it to. This will allow it to overwrite Health Lift. Radiant Loudspeaker should allow the playing of multiple songs more consistently, with less sound issues. Tameable Ant mounts now properly stealth their rider during Survival Tameable Bat mounts completely reveal stealthed players rather than \"blinking\" them out of stealth. Jewelry Mana Seals are now listed at the Starlight Salvage Forge instead of the Sunlight and Moonlight ones. The Sunlight forge no longer has misplaced \"Archeum Transmutation\" recipes Ayanad Plate Medium Small Seal is now correctly named Ayanad Plate Small Mana Seal. Thanks Nugget, finally got around to it. Land demolition timers now properly show the entire 30 minute window again. Rookborne Basin and Rokhala Mountains world maps should now properly display. Unit frames and raid frames no longer require perfect stillness to click. This should solve a longstanding issue of dead clicks when trying to switch targets. A number of new client fixes have been added: Sound now recovers after switching or reconnecting audio devices in more cases. Buff icons no longer randomly spread out when switching between player and world boss targets Radius Invite now properly resets after the cooldown elapses during loading screens (Think about reforming Serpentis groups) The reverb echo is restored after an audio device restart. Start-up crash when a sound device's name contains a % sign. Start-up crash under Wine/DXVK. Crashes involving trees and foliage, physics, streamed objects being removed, textures, quest cinematics during a zone load, and addon UI layers. Addon API Equipping through addons, such as Hot Swap, works again.",
+ "html": "<div><div><span><span><img alt src=\"/wiki-files/c1/c1620a8c84de387f5f0fb0bb5d8e2e29b4a0f137.png\" width=\"1200\" height=\"400\" loading=\"lazy\"></span></span></div><div><div><span>Update</span><span>24 November 2026</span><span>·</span><a href=\"/wiki/news\">All news</a><span>·</span><a rel=\"noopener\" href=\"https://aa-classic.com/news/patch-notes-november-24-2026\">Original post on aa-classic.com</a></div><div>📜Patch Notes - November 24, 2026</div><div>Choose your Ayanad accessory with new Enlightened Jewelry Mana Sigils! Shadow sets gain Shadow Veil, Red Freighters become Growlgate Smugglers, and the Ghost Wedding Festival haunts White Arden until Dec 7. Plus Mana Seal changes and fixes!</div></div></div>\n<h2 id=\"Features\">Features</h2>\n<ul><li><b>New: Enlightened Jewelry Mana Sigils.</b>\n<ul><li>Crafted at the Starlight Salvage Forge under Mana Seals, requiring 230,000 Machining.</li>\n<li>The cost is 203 mana wisps, small or large. <b>Remember, this allows you to choose your resulting accessory.</b></li>\n<li>Use the Small mana sigil on an Enlightened ring or earring (Ayanad, Arcanist, Shadow, Oracle, Berserker, Oath or Salvation). It becomes a Cloaked Enlightened Ayanad Ring or Earring of the same grade.</li>\n<li>Use the Large mana sigil on an Enlightened necklace (Ayanad, Arcanist, Shadow, Oracle, Berserker, or the Colossus, Dread and Tempest boss necklaces). It becomes a Cloaked Enlightened Ayanad Necklace of the same grade.</li>\n<li>Open the cloaked item to choose any Enlightened Ayanad version of that slot.</li></ul></li>\n<li><b>Mana Seals for weapons and armor now cost more wisps.</b>\n<ul><li>This has been adjusted from recipes created long ago on ArcheAge Classic, when the economy was much different. What was intended to be a luxury method of allowing regrading at a lower tier like Magnificent has turned into the preferred crafting method for generating wisps.</li>\n<li>This is a necessary change for the crafting economy of ArcheAge Classic.</li></ul></li></ul>\n<table class=\"wikitable\">\n\n<tbody><tr>\n<th>Mana Seal</th>\n<th>Delphinad (old → new)</th>\n<th>Ayanad (old → new)\n</th></tr>\n<tr>\n<td>One-Hander Metal</td>\n<td>12 → <b>22</b></td>\n<td>29 (unchanged)\n</td></tr>\n<tr>\n<td>Two-Hander Metal</td>\n<td>12 → <b>22</b></td>\n<td>29 (unchanged)\n</td></tr>\n<tr>\n<td>Wooden</td>\n<td>12 → <b>22</b></td>\n<td>29 (unchanged)\n</td></tr>\n<tr>\n<td>Musical</td>\n<td>12 → <b>22</b></td>\n<td>29 (unchanged)\n</td></tr>\n<tr>\n<td>Chest (Cloth / Leather / Plate)</td>\n<td>51 → <b>75</b></td>\n<td>77 → <b>98</b>\n</td></tr>\n<tr>\n<td>Pants (Cloth / Leather / Plate)</td>\n<td>38 → <b>65</b></td>\n<td>58 → <b>85</b>\n</td></tr>\n<tr>\n<td>Medium (Cloth / Leather / Plate)</td>\n<td>32 → <b>55</b></td>\n<td>48 → <b>72</b>\n</td></tr>\n<tr>\n<td>Small (Cloth / Leather / Plate)</td>\n<td>19 → <b>45</b></td>\n<td>29 → <b>59</b>\n</td></tr></tbody></table>\n<ul><li><b>Enlightened Shadow 3-piece set effect has been expanded upon.</b>\n<ul><li><b>Shadow Veil:</b> when Stealth ends or is broken, enemies can't target you for 1.5 seconds. There is a cooldown that stops this triggering again for 10 seconds.</li>\n<li>Killing a player resets the cooldown of Stealth.</li></ul></li>\n<li><b>Red Farm Freighters can now become a Growlgate Smuggler.</b>\n<ul><li>New Carpentry Workbench recipe: Scroll: Red Farm Freighter + Growlgate Smuggler Fusion Certificate gives a Scroll: Growlgate Smuggler.</li>\n<li>The Red Hauler Fusion Certificate used to make the freighter red is given back.</li></ul></li>\n<li><b>The Ghost Wedding Festival has returned to White Arden.</b>\n<ul><li>Step through the Rift: Ghost Wedding to take on the festival quests and earn Ghost Wedding Festival Commemorative Coins.</li>\n<li>The festival runs until December 7.</li></ul></li></ul>\n<h2 id=\"Bug_Fixes\">Bug Fixes</h2>\n<ul><li>The issue with Mist Missile Rain triggering properly has had fixes applied. It should be much more consistent now.</li>\n<li>Radiant Defense Mark now causes Refreshment to apply the same rank that Bear's Vigor would cause it to. This will allow it to overwrite Health Lift.</li>\n<li>Radiant Loudspeaker should allow the playing of multiple songs more consistently, with less sound issues.</li>\n<li>Tameable Ant mounts now properly stealth their rider during Survival</li>\n<li>Tameable Bat mounts completely reveal stealthed players rather than \"blinking\" them out of stealth.</li>\n<li>Jewelry Mana Seals are now listed at the Starlight Salvage Forge instead of the Sunlight and Moonlight ones.</li>\n<li>The Sunlight forge no longer has misplaced \"Archeum Transmutation\" recipes</li>\n<li>Ayanad Plate Medium Small Seal is now correctly named Ayanad Plate Small Mana Seal. Thanks Nugget, finally got around to it.</li>\n<li>Land demolition timers now properly show the entire 30 minute window again.</li>\n<li>Rookborne Basin and Rokhala Mountains world maps should now properly display.</li>\n<li>Unit frames and raid frames no longer require perfect stillness to click. This should solve a longstanding issue of dead clicks when trying to switch targets.</li>\n<li>A number of new client fixes have been added:\n<ul><li>Sound now recovers after switching or reconnecting audio devices in more cases.</li>\n<li>Buff icons no longer randomly spread out when switching between player and world boss targets</li>\n<li>Radius Invite now properly resets after the cooldown elapses during loading screens (Think about reforming Serpentis groups)</li>\n<li>The reverb echo is restored after an audio device restart.</li>\n<li>Start-up crash when a sound device's name contains a&#160;% sign.</li>\n<li>Start-up crash under Wine/DXVK.</li>\n<li>Crashes involving trees and foliage, physics, streamed objects being removed, textures, quest cinematics during a zone load, and addon UI layers.</li></ul></li></ul>\n<h2 id=\"Addon_API\">Addon API</h2>\n<ul><li>Equipping through addons, such as Hot Swap, works again.</li></ul>",
+ "wikitext": "{{NewsArticle\n|title=📜Patch Notes - November 24, 2026\n|slug=patch-notes-november-24-2026\n|date=2026-11-24 04:00\n|category=Update\n|image=News aac discovery thumbnail big-f03e7c.png\n|summary=Choose your Ayanad accessory with new Enlightened Jewelry Mana Sigils! Shadow sets gain Shadow Veil, Red Freighters become Growlgate Smugglers, and the Ghost Wedding Festival haunts White Arden until Dec 7. Plus Mana Seal changes and fixes!\n|source=https://aa-classic.com/news/patch-notes-november-24-2026\n}}\n\n== Features ==\n* '''New: Enlightened Jewelry Mana Sigils.'''\n** Crafted at the Starlight Salvage Forge under Mana Seals, requiring 230,000 Machining.\n** The cost is 203 mana wisps, small or large. '''Remember, this allows you to choose your resulting accessory.'''\n** Use the Small mana sigil on an Enlightened ring or earring (Ayanad, Arcanist, Shadow, Oracle, Berserker, Oath or Salvation). It becomes a Cloaked Enlightened Ayanad Ring or Earring of the same grade.\n** Use the Large mana sigil on an Enlightened necklace (Ayanad, Arcanist, Shadow, Oracle, Berserker, or the Colossus, Dread and Tempest boss necklaces). It becomes a Cloaked Enlightened Ayanad Necklace of the same grade.\n** Open the cloaked item to choose any Enlightened Ayanad version of that slot.\n* '''Mana Seals for weapons and armor now cost more wisps.'''\n** This has been adjusted from recipes created long ago on ArcheAge Classic, when the economy was much different. What was intended to be a luxury method of allowing regrading at a lower tier like Magnificent has turned into the preferred crafting method for generating wisps.\n** This is a necessary change for the crafting economy of ArcheAge Classic.\n\n{| class=\"wikitable\"\n|-\n! Mana Seal !! Delphinad (old → new) !! Ayanad (old → new)\n|-\n| One-Hander Metal || 12 → '''22''' || 29 (unchanged)\n|-\n| Two-Hander Metal || 12 → '''22''' || 29 (unchanged)\n|-\n| Wooden || 12 → '''22''' || 29 (unchanged)\n|-\n| Musical || 12 → '''22''' || 29 (unchanged)\n|-\n| Chest (Cloth / Leather / Plate) || 51 → '''75''' || 77 → '''98'''\n|-\n| Pants (Cloth / Leather / Plate) || 38 → '''65''' || 58 → '''85'''\n|-\n| Medium (Cloth / Leather / Plate) || 32 → '''55''' || 48 → '''72'''\n|-\n| Small (Cloth / Leather / Plate) || 19 → '''45''' || 29 → '''59'''\n|}\n\n* '''Enlightened Shadow 3-piece set effect has been expanded upon.'''\n** '''Shadow Veil:''' when Stealth ends or is broken, enemies can't target you for 1.5 seconds. There is a cooldown that stops this triggering again for 10 seconds.\n** Killing a player resets the cooldown of Stealth.\n* '''Red Farm Freighters can now become a Growlgate Smuggler.'''\n** New Carpentry Workbench recipe: Scroll: Red Farm Freighter + Growlgate Smuggler Fusion Certificate gives a Scroll: Growlgate Smuggler.\n** The Red Hauler Fusion Certificate used to make the freighter red is given back.\n* '''The Ghost Wedding Festival has returned to White Arden.'''\n** Step through the Rift: Ghost Wedding to take on the festival quests and earn Ghost Wedding Festival Commemorative Coins.\n** The festival runs until December 7.\n\n== Bug Fixes ==\n* The issue with Mist Missile Rain triggering properly has had fixes applied. It should be much more consistent now.\n* Radiant Defense Mark now causes Refreshment to apply the same rank that Bear's Vigor would cause it to. This will allow it to overwrite Health Lift.\n* Radiant Loudspeaker should allow the playing of multiple songs more consistently, with less sound issues.\n* Tameable Ant mounts now properly stealth their rider during Survival\n* Tameable Bat mounts completely reveal stealthed players rather than \"blinking\" them out of stealth.\n* Jewelry Mana Seals are now listed at the Starlight Salvage Forge instead of the Sunlight and Moonlight ones.\n* The Sunlight forge no longer has misplaced \"Archeum Transmutation\" recipes\n* Ayanad Plate Medium Small Seal is now correctly named Ayanad Plate Small Mana Seal. Thanks Nugget, finally got around to it.\n* Land demolition timers now properly show the entire 30 minute window again.\n* Rookborne Basin and Rokhala Mountains world maps should now properly display.\n* Unit frames and raid frames no longer require perfect stillness to click. This should solve a longstanding issue of dead clicks when trying to switch targets.\n* A number of new client fixes have been added:\n** Sound now recovers after switching or reconnecting audio devices in more cases.\n** Buff icons no longer randomly spread out when switching between player and world boss targets\n** Radius Invite now properly resets after the cooldown elapses during loading screens (Think about reforming Serpentis groups)\n** The reverb echo is restored after an audio device restart.\n** Start-up crash when a sound device's name contains a % sign.\n** Start-up crash under Wine/DXVK.\n** Crashes involving trees and foliage, physics, streamed objects being removed, textures, quest cinematics during a zone load, and addon UI layers.\n\n== Addon API ==\n* Equipping through addons, such as Hot Swap, works again."
+}
