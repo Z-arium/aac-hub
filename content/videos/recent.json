@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-01T03:10:23.912Z",
+  "updated": "2026-12-02T03:33:20.253Z",
   "videos": [
+    {
+      "id": "1lnQ-GAzbQ8",
+      "title": "Archeage Classic",
+      "channel": "Scyfer007",
+      "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
+      "published": "2026-12-01T17:58:01Z"
+    },
     {
       "id": "x0KAKlN3cYA",
       "title": "Archeage Classic PVP Hostile Faction Kill 02",
@@ -139,7 +146,7 @@
       "title": "Archeage Classic - AK is a Monster of a Healer",
       "channel": "Immortal Gladiator",
       "channelUrl": "https://www.youtube.com/channel/UChtDbhhSo3CmkT-Lhs-XBFw",
-      "published": "2026-10-07T20:27:51Z"
+      "published": "2026-10-07T20:27:51+00:00"
     },
     {
       "id": "KRAhxS0av1c",
@@ -280,13 +287,6 @@
       "channel": "Godsu",
       "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
       "published": "2026-08-09T23:13:41+00:00"
-    },
-    {
-      "id": "e5a4ng4cJtY",
-      "title": "archeage classic - ashes.",
-      "channel": "nerd4tw",
-      "channelUrl": "https://www.youtube.com/channel/UCBC8L87Tms_dvuV7fJVrxHw",
-      "published": "2026-08-03T16:33:51Z"
     },
     {
       "id": "gF6FJZXlsb4",
