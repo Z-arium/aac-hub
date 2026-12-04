@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-04T08:08:50.245Z",
+  "updated": "2026-12-04T21:11:41.707Z",
   "videos": [
+    {
+      "id": "_FjN3iN4TbI",
+      "title": "Archeage Classic",
+      "channel": "Scyfer007",
+      "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
+      "published": "2026-12-04T19:11:57Z"
+    },
+    {
+      "id": "j5ovMFVgG3o",
+      "title": "Archeage Classic",
+      "channel": "Scyfer007",
+      "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
+      "published": "2026-12-04T18:01:36Z"
+    },
     {
       "id": "2Cx0Rw6XEXA",
       "title": "Archeage Classic: Mistmerrow PvP (PlateRunner)",
@@ -146,7 +160,7 @@
       "title": "Archeage Classic PvP CL Puri POV",
       "channel": "Mc Nasty",
       "channelUrl": "https://www.youtube.com/channel/UCqp_bFhNBtFjkrC6-HH32lQ",
-      "published": "2026-10-15T22:16:55Z"
+      "published": "2026-10-15T22:16:55+00:00"
     },
     {
       "id": "lrghGh8lXXI",
@@ -322,20 +336,6 @@
       "channel": "ArcheAge Classic",
       "channelUrl": "https://www.youtube.com/channel/UC8BqcwyGBJk70GYqKlyTfwQ",
       "published": "2026-07-26T17:00:30+00:00"
-    },
-    {
-      "id": "Jb1AahgBHB4",
-      "title": "Archeage Classic - When karma gives you back the packs you lost the other day!",
-      "channel": "Immortal Gladiator",
-      "channelUrl": "https://www.youtube.com/channel/UChtDbhhSo3CmkT-Lhs-XBFw",
-      "published": "2026-07-20T10:56:10+00:00"
-    },
-    {
-      "id": "48ZNnrr9oCo",
-      "title": "ArcheAge: Classic Type Shit?",
-      "channel": "Ferelia ArcheAge",
-      "channelUrl": "https://www.youtube.com/channel/UCGFoyqbR4pJU-HUDxGokVsw",
-      "published": "2026-07-09T06:54:05+00:00"
     }
   ]
 }
