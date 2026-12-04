@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-03T08:14:22.001Z",
+  "updated": "2026-12-04T08:08:50.245Z",
   "videos": [
+    {
+      "id": "2Cx0Rw6XEXA",
+      "title": "Archeage Classic: Mistmerrow PvP (PlateRunner)",
+      "channel": "Dovahkiing",
+      "channelUrl": "https://www.youtube.com/channel/UCShpC8fjJm9g2RZ8_AfcfMg",
+      "published": "2026-12-03T22:36:16Z"
+    },
+    {
+      "id": "vKylGP3OoeQ",
+      "title": "Archeage Classic",
+      "channel": "Scyfer007",
+      "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
+      "published": "2026-12-03T19:41:59Z"
+    },
     {
       "id": "1lnQ-GAzbQ8",
       "title": "Archeage Classic",
@@ -322,20 +336,6 @@
       "channel": "Ferelia ArcheAge",
       "channelUrl": "https://www.youtube.com/channel/UCGFoyqbR4pJU-HUDxGokVsw",
       "published": "2026-07-09T06:54:05+00:00"
-    },
-    {
-      "id": "zMK9XzLLygw",
-      "title": "Howling Thundergod's Staff | ArcheAge Classic",
-      "channel": "ArcheAge Classic",
-      "channelUrl": "https://www.youtube.com/channel/UC8BqcwyGBJk70GYqKlyTfwQ",
-      "published": "2026-07-03T14:34:20+00:00"
-    },
-    {
-      "id": "XfWDzQ5nKvE",
-      "title": "Archeage Classic gvg 40x40?",
-      "channel": "CandyLove",
-      "channelUrl": "https://www.youtube.com/channel/UCTx0PZkzJdeJmwdeYpfLw7Q",
-      "published": "2026-06-16T13:07:41+00:00"
     }
   ]
 }
