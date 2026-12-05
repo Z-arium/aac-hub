@@ -1,19 +1,26 @@
 {
-  "updated": "2026-12-05T08:26:03.405Z",
+  "updated": "2026-12-05T20:53:26.619Z",
   "videos": [
     {
-      "id": "j5ovMFVgG3o",
+      "id": "CBkD5UegEJ4",
       "title": "Archeage Classic",
       "channel": "Scyfer007",
       "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
-      "published": "2026-12-05T06:47:41Z"
+      "published": "2026-12-05T15:10:22Z"
     },
     {
       "id": "_FjN3iN4TbI",
       "title": "Archeage Classic",
       "channel": "Scyfer007",
       "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
-      "published": "2026-12-04T19:11:57Z"
+      "published": "2026-12-05T09:34:01Z"
+    },
+    {
+      "id": "j5ovMFVgG3o",
+      "title": "Archeage Classic",
+      "channel": "Scyfer007",
+      "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
+      "published": "2026-12-05T06:47:41Z"
     },
     {
       "id": "2Cx0Rw6XEXA",
@@ -230,7 +237,7 @@
       "title": "AA Classic 19 - holding",
       "channel": "Godsu",
       "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
-      "published": "2026-09-24T16:39:18+00:00"
+      "published": "2026-09-24T16:39:18Z"
     },
     {
       "id": "cR9eXqcV3R8",
@@ -261,6 +268,13 @@
       "published": "2026-09-05T07:01:33+00:00"
     },
     {
+      "id": "TFvGtzkU7HQ",
+      "title": "Archeage Classic | Healer or not..",
+      "channel": "Mintolka",
+      "channelUrl": "https://www.youtube.com/channel/UCdI6agYr54ph74uRqSCPjzw",
+      "published": "2026-09-01T20:55:13Z"
+    },
+    {
       "id": "HL97bsuticI",
       "title": "AA Classic 17 - NATO (30 WARRIORS) vs Axis Powers (300 uneducated) (no pvp studied)",
       "channel": "Godsu",
@@ -286,7 +300,7 @@
       "title": "ArcheAge: Classic - Archery Timmy",
       "channel": "Ferelia ArcheAge",
       "channelUrl": "https://www.youtube.com/channel/UCGFoyqbR4pJU-HUDxGokVsw",
-      "published": "2026-08-16T17:45:05+00:00"
+      "published": "2026-08-16T17:45:05Z"
     },
     {
       "id": "j8rtK1M7dDg",
@@ -322,20 +336,6 @@
       "channel": "Godsu",
       "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
       "published": "2026-08-02T07:11:43+00:00"
-    },
-    {
-      "id": "cbcjfImbLPY",
-      "title": "ArcheAge Classic: Discovery Trailer (1.3.6)",
-      "channel": "ArcheAge Classic",
-      "channelUrl": "https://www.youtube.com/channel/UC8BqcwyGBJk70GYqKlyTfwQ",
-      "published": "2026-07-26T17:00:30+00:00"
-    },
-    {
-      "id": "Jb1AahgBHB4",
-      "title": "Archeage Classic - When karma gives you back the packs you lost the other day!",
-      "channel": "Immortal Gladiator",
-      "channelUrl": "https://www.youtube.com/channel/UChtDbhhSo3CmkT-Lhs-XBFw",
-      "published": "2026-07-20T10:56:10+00:00"
     }
   ]
 }
