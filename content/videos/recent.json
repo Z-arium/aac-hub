@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-06T08:10:19.144Z",
+  "updated": "2026-12-07T08:56:09.820Z",
   "videos": [
+    {
+      "id": "3LWsAnrEBaI",
+      "title": "Archeage Classic 1.3.6 | :) #pvp #games #archeage",
+      "channel": "Afraiid",
+      "channelUrl": "https://www.youtube.com/channel/UCZFZjbGdTsJ0rgPt3UTtsqA",
+      "published": "2026-12-06T21:29:33Z"
+    },
     {
       "id": "CBkD5UegEJ4",
       "title": "Archeage Classic",
@@ -329,13 +336,6 @@
       "channel": "ArcheAge Classic",
       "channelUrl": "https://www.youtube.com/channel/UC8BqcwyGBJk70GYqKlyTfwQ",
       "published": "2026-08-02T17:30:06+00:00"
-    },
-    {
-      "id": "Agq9rrMaIxI",
-      "title": "AA Classic 14 - ayanad changed SOON (trust) (its coming)",
-      "channel": "Godsu",
-      "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
-      "published": "2026-08-02T07:11:43+00:00"
     }
   ]
 }
