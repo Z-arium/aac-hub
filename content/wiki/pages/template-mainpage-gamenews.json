@@ -1,0 +1,18 @@
+{
+ "slug": "template-mainpage-gamenews",
+ "title": "Template:MainPage/GameNews",
+ "ns": 10,
+ "model": "wikitext",
+ "pageid": 61048,
+ "revid": 64972,
+ "updated": "2026-12-05T16:37:43Z",
+ "source": "https://wiki.aa-classic.com/Template:MainPage/GameNews",
+ "headings": [],
+ "tables": [],
+ "images": [
+  "News banners-banner announcement.png"
+ ],
+ "text": "Game NewsMoving Forward: Community Guidelines, Communications and Moderation · 5 Dec 2026",
+ "html": "<div><span><span><a href=\"/wiki/news\"><img alt src=\"/wiki-files/47/476edd3499075a5a5ff531ae1bcf619523d0a8e1.png\" width=\"512\" height=\"512\" loading=\"lazy\"></a></span></span><a href=\"/wiki/news\"><span>Game News</span><span>Moving Forward: Community Guidelines, Communications and Moderation · 5 Dec 2026</span></a></div>",
+ "wikitext": "<div class=\"aa-mp-card\"><span class=\"aa-mp-pic\">[[File:News banners-banner announcement.png|link=News|alt=]]</span>[[News|<span class=\"aa-mp-cardtitle\">Game News</span><span class=\"aa-mp-cardsub\">Moving Forward: Community Guidelines, Communications and Moderation · 5 Dec 2026</span>]]</div><!-- written by sync_news.py -->"
+}
