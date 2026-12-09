@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-07T08:56:09.820Z",
+  "updated": "2026-12-09T11:58:49.880Z",
   "videos": [
+    {
+      "id": "hiDslquT1zY",
+      "title": "Archeage Classic",
+      "channel": "Scyfer007",
+      "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
+      "published": "2026-12-08T23:24:40Z"
+    },
     {
       "id": "3LWsAnrEBaI",
       "title": "Archeage Classic 1.3.6 | :) #pvp #games #archeage",
@@ -329,13 +336,6 @@
       "channel": "Godsu",
       "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
       "published": "2026-08-09T23:13:41+00:00"
-    },
-    {
-      "id": "gF6FJZXlsb4",
-      "title": "Enlightened Ayanad Preview | ArcheAge Classic: Discovery (1.3.6)",
-      "channel": "ArcheAge Classic",
-      "channelUrl": "https://www.youtube.com/channel/UC8BqcwyGBJk70GYqKlyTfwQ",
-      "published": "2026-08-02T17:30:06+00:00"
     }
   ]
 }
