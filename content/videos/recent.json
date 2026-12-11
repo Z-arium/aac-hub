@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-10T23:31:05.672Z",
+  "updated": "2026-12-11T15:47:17.718Z",
   "videos": [
+    {
+      "id": "DwJebv-B138",
+      "title": "ArcheAge Classic - Ayanad Library farm - 1st floor. Zero HP/MP pots",
+      "channel": "Horacio Garcia",
+      "channelUrl": "https://www.youtube.com/channel/UCnuRk3IoOSUqaUZwvqa4idg",
+      "published": "2026-12-11T05:32:25Z"
+    },
     {
       "id": "WvKxAf82i9A",
       "title": "Archeage Classic",
@@ -329,13 +336,6 @@
       "channel": "Ferelia ArcheAge",
       "channelUrl": "https://www.youtube.com/channel/UCGFoyqbR4pJU-HUDxGokVsw",
       "published": "2026-08-16T17:45:05Z"
-    },
-    {
-      "id": "j8rtK1M7dDg",
-      "title": "this is why @AAClassic NEEDED proximity chat #archeage",
-      "channel": "IcyZinHD",
-      "channelUrl": "https://www.youtube.com/channel/UCQozDAKwpsRPA-1682CwkEA",
-      "published": "2026-08-14T18:45:25Z"
     }
   ]
 }
