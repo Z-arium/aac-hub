@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-17T13:45:48.360Z",
+  "updated": "2026-12-17T22:29:00.945Z",
   "videos": [
+    {
+      "id": "0Rqanb445XM",
+      "title": "Archeage Classic",
+      "channel": "Scyfer007",
+      "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
+      "published": "2026-12-17T17:52:06Z"
+    },
     {
       "id": "DwJebv-B138",
       "title": "ArcheAge Classic - Ayanad Library farm - 1st floor. Zero HP/MP pots",
@@ -329,13 +336,6 @@
       "channel": "Godsu",
       "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
       "published": "2026-08-17T03:50:29+00:00"
-    },
-    {
-      "id": "As1UBYlKLV0",
-      "title": "ArcheAge: Classic - Archery Timmy",
-      "channel": "Ferelia ArcheAge",
-      "channelUrl": "https://www.youtube.com/channel/UCGFoyqbR4pJU-HUDxGokVsw",
-      "published": "2026-08-16T17:45:05+00:00"
     }
   ]
 }
