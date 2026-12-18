@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:54:14.934Z",
+  "updated": "2026-12-18T22:25:56.763Z",
   "videos": [
     {
       "id": "0Rqanb445XM",
@@ -167,14 +167,7 @@
       "title": "REGRADE OUT OF TIMMYAGE - ArcheAge: Classic",
       "channel": "Ferelia ArcheAge",
       "channelUrl": "https://www.youtube.com/channel/UCGFoyqbR4pJU-HUDxGokVsw",
-      "published": "2026-11-03T00:25:06Z"
-    },
-    {
-      "id": "PgvvvfL2FpQ",
-      "title": "Archeage Classic: Trashtalk Gone Wrong!",
-      "channel": "Dovahkiing",
-      "channelUrl": "https://www.youtube.com/channel/UCShpC8fjJm9g2RZ8_AfcfMg",
-      "published": "2026-11-01T22:42:44Z"
+      "published": "2026-11-03T00:25:06+00:00"
     },
     {
       "id": "djTwVlt4PzQ",
@@ -310,13 +303,6 @@
       "published": "2026-09-05T07:01:33+00:00"
     },
     {
-      "id": "TFvGtzkU7HQ",
-      "title": "Archeage Classic | Healer or not..",
-      "channel": "Mintolka",
-      "channelUrl": "https://www.youtube.com/channel/UCdI6agYr54ph74uRqSCPjzw",
-      "published": "2026-09-01T20:55:13Z"
-    },
-    {
       "id": "HL97bsuticI",
       "title": "AA Classic 17 - NATO (30 WARRIORS) vs Axis Powers (300 uneducated) (no pvp studied)",
       "channel": "Godsu",
@@ -324,18 +310,32 @@
       "published": "2026-08-22T07:15:05+00:00"
     },
     {
-      "id": "DzRH_e1skPw",
-      "title": "Healer AAClassic",
-      "channel": "Lolwna",
-      "channelUrl": "https://www.youtube.com/channel/UCQxkAvj_OtOOVQ9zS6Pj2aA",
-      "published": "2026-08-20T18:11:27Z"
-    },
-    {
       "id": "AM3oj3KW8Y4",
       "title": "AA Classic 16 - 1942 Axis Powers (200 LOSERS) vs NATO (40 NC WARRIORS)",
       "channel": "Godsu",
       "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
       "published": "2026-08-17T03:50:29+00:00"
+    },
+    {
+      "id": "As1UBYlKLV0",
+      "title": "ArcheAge: Classic - Archery Timmy",
+      "channel": "Ferelia ArcheAge",
+      "channelUrl": "https://www.youtube.com/channel/UCGFoyqbR4pJU-HUDxGokVsw",
+      "published": "2026-08-16T17:45:05+00:00"
+    },
+    {
+      "id": "Zk67_OMvOXs",
+      "title": "Voice Chat Beta | ArcheAge Classic",
+      "channel": "ArcheAge Classic",
+      "channelUrl": "https://www.youtube.com/channel/UC8BqcwyGBJk70GYqKlyTfwQ",
+      "published": "2026-08-12T15:41:03+00:00"
+    },
+    {
+      "id": "o7EHmYiqmSo",
+      "title": "AA Classic 15 - 150 LOSERS vs 60 of NC's STRONGEST warriors (no way BV loses AGAIN)",
+      "channel": "Godsu",
+      "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
+      "published": "2026-08-09T23:13:41+00:00"
     }
   ]
 }
