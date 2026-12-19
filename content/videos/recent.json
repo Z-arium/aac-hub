@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:45:35.609Z",
+  "updated": "2026-12-19T21:40:35.284Z",
   "videos": [
     {
       "id": "1hw_fG0D6Cw",
@@ -177,13 +177,6 @@
       "published": "2026-11-03T00:25:06Z"
     },
     {
-      "id": "PgvvvfL2FpQ",
-      "title": "Archeage Classic: Trashtalk Gone Wrong!",
-      "channel": "Dovahkiing",
-      "channelUrl": "https://www.youtube.com/channel/UCShpC8fjJm9g2RZ8_AfcfMg",
-      "published": "2026-11-01T22:42:44Z"
-    },
-    {
       "id": "djTwVlt4PzQ",
       "title": "AA Classic 21 - always a numbers cope",
       "channel": "Godsu",
@@ -336,6 +329,13 @@
       "channel": "Godsu",
       "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
       "published": "2026-08-17T03:50:29+00:00"
+    },
+    {
+      "id": "As1UBYlKLV0",
+      "title": "ArcheAge: Classic - Archery Timmy",
+      "channel": "Ferelia ArcheAge",
+      "channelUrl": "https://www.youtube.com/channel/UCGFoyqbR4pJU-HUDxGokVsw",
+      "published": "2026-08-16T17:45:05+00:00"
     }
   ]
 }
