@@ -1,12 +1,19 @@
 {
-  "updated": "2026-12-23T14:20:25.897Z",
+  "updated": "2026-12-23T23:30:04.236Z",
   "videos": [
+    {
+      "id": "434GTXURE5g",
+      "title": "Archeage Classic | POV: 1 healer, 10ppl, cannons. F",
+      "channel": "Mintolka",
+      "channelUrl": "https://www.youtube.com/channel/UCdI6agYr54ph74uRqSCPjzw",
+      "published": "2026-12-23T21:52:46Z"
+    },
     {
       "id": "Bk2NzD0uUW4",
       "title": "Archeage Classic",
       "channel": "Scyfer007",
       "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
-      "published": "2026-12-23T05:14:17Z"
+      "published": "2026-12-23T21:16:27Z"
     },
     {
       "id": "64xVb9w3tOM",
@@ -126,6 +133,13 @@
       "channel": "Scyfer007",
       "channelUrl": "https://www.youtube.com/channel/UC71x8kgWxvKzi7sTG3FINpA",
       "published": "2026-11-30T13:31:57Z"
+    },
+    {
+      "id": "8pvPeDlxbHw",
+      "title": "Anuel AA Classic and Modern Hits | Éxitos Más Escuchados",
+      "channel": "Winter Chords",
+      "channelUrl": "https://www.youtube.com/channel/UCnL6rEq8E3WItoaiXDIyMQg",
+      "published": "2026-11-27T06:32:09Z"
     },
     {
       "id": "tVtCq85tVKo",
@@ -322,20 +336,6 @@
       "channel": "Godsu",
       "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
       "published": "2026-09-05T07:01:33+00:00"
-    },
-    {
-      "id": "TFvGtzkU7HQ",
-      "title": "Archeage Classic | Healer or not..",
-      "channel": "Mintolka",
-      "channelUrl": "https://www.youtube.com/channel/UCdI6agYr54ph74uRqSCPjzw",
-      "published": "2026-09-01T20:55:13Z"
-    },
-    {
-      "id": "HL97bsuticI",
-      "title": "AA Classic 17 - NATO (30 WARRIORS) vs Axis Powers (300 uneducated) (no pvp studied)",
-      "channel": "Godsu",
-      "channelUrl": "https://www.youtube.com/channel/UCJmrtH4yitAnt2jphUrJw-w",
-      "published": "2026-08-22T07:15:05+00:00"
     }
   ]
 }
